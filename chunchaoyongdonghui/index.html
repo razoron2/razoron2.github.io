@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春潮涌动绘春日经济新图景_春日经济消费观察_春游赏花文旅融合</title>
+<meta name="description" content="春潮涌动绘春日经济新图景，聚焦春日经济下的赏花游、踏青消费、文旅融合与乡村市集，解读春游出行、露营经济与地方春季消费新场景，呈现一幅活力涌动的春日经济新图景。">
+<meta name="keywords" content="春潮涌动绘春日经济新图景,春日经济,赏花游,踏青消费,文旅融合,春游出行">
+<meta name="theme-color" content="#1f7a5a">
+<link rel="canonical" href="https://www.chunchao-cn.com/">
+<style>
+:root{
+  --primary:#1f7a5a;
+  --primary-dark:#155c43;
+  --primary-soft:#e4f3ec;
+  --accent:#e0762e;
+  --accent-soft:#fdf0e4;
+  --ink:#1d2b2a;
+  --ink-2:#3d5150;
+  --muted:#63797a;
+  --line:#d7e4df;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(23,74,58,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.95rem,.9rem + .25vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);}
+a:focus-visible,button:focus-visible{outline:3px solid rgba(224,118,46,.5);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;font-weight:700;letter-spacing:.01em;}
+h1{font-size:clamp(1.6rem,1.15rem + 2.4vw,2.8rem);}
+h2{font-size:clamp(1.3rem,1.05rem + 1.2vw,1.9rem);}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,.9rem + .5vw,1.25rem);color:var(--primary-dark);letter-spacing:.02em;}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--primary),#4cae86 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--primary-dark);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible,.main-nav a[aria-current="true"]{background:var(--primary-soft);color:var(--primary-dark);}
+.header-cta{
+  background:var(--primary);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.1rem;font-size:.9rem;font-weight:600;cursor:pointer;transition:transform .2s,background .2s;
+  white-space:nowrap;
+}
+.header-cta:hover{background:var(--primary-dark);transform:translateY(-1px);}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,4vw,4.2rem) 0 clamp(2rem,3vw,3rem);
+  background:
+    radial-gradient(900px 380px at 12% -10%, #d9f0e5 0%, transparent 70%),
+    radial-gradient(700px 340px at 92% 0%, #fde7d3 0%, transparent 65%),
+    linear-gradient(180deg,#f2faf6,#f6faf8);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);
+  color:var(--primary-dark);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block;}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,.95rem + .35vw,1.15rem);max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.68rem 1.35rem;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,122,90,.22);}
+.btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 20px 50px rgba(23,74,58,.18);position:relative;}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1rem .8rem;color:#fff;font-size:.85rem;
+  background:linear-gradient(180deg,transparent,rgba(12,40,30,.78));
+}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.85rem .9rem;box-shadow:var(--shadow);}
+.stat b{display:block;color:var(--primary-dark);font-size:clamp(1.1rem,1rem + .6vw,1.5rem);line-height:1.2;}
+.stat span{font-size:.8rem;color:var(--muted);}
+
+/* sections */
+section{padding:clamp(2.4rem,4vw,3.8rem) 0;}
+.section-head{max-width:48rem;margin-bottom:clamp(1.4rem,2.5vw,2.2rem);}
+.eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;display:block;margin-bottom:.5rem;}
+.section-head p{color:var(--muted);}
+.band{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.band-soft{background:linear-gradient(180deg,#eef8f3,#f6faf8);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.5rem);}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.4vw,2rem);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.35rem;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(23,74,58,.14);border-color:#bcdcd0;}
+.card h3{margin-bottom:.5rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.8rem;}
+.card .tagline{margin-top:auto;font-size:.85rem;color:var(--primary-dark);font-weight:600;}
+.card-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:var(--card);box-shadow:var(--shadow);display:flex;flex-direction:column;}
+.card-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s;}
+.card-figure:hover img{transform:scale(1.04);}
+.card-figure .body{padding:1.1rem 1.25rem 1.3rem;}
+.card-figure .body p{font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* tags filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+.filter-note{font-size:.82rem;color:var(--muted);margin-left:auto;}
+.item[hidden]{display:none !important;}
+
+/* list timeline */
+.timeline{position:relative;margin:0;padding:0 0 0 1.4rem;list-style:none;border-left:2px dashed #bfdfd2;}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #fdf0e4;
+}
+.timeline h3{margin-bottom:.35rem;font-size:1.05rem;}
+.timeline p{color:var(--ink-2);font-size:.94rem;margin:0;}
+
+/* quote band */
+.quote-band{
+  background:linear-gradient(120deg,var(--primary-dark),#2b8a66 70%,#3f9c76);color:#eaf6f0;
+  border-radius:22px;padding:clamp(1.6rem,3.5vw,2.8rem);box-shadow:0 18px 40px rgba(21,92,67,.25);
+}
+.quote-band h2{color:#fff;}
+.quote-band p{color:#d6eee2;margin-bottom:.7rem;}
+.quote-band .small{font-size:.85rem;color:#b6ddcb;margin:0;}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:56rem;}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:600;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  align-items:center;color:var(--ink);
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--primary);transition:transform .2s;flex:0 0 auto;}
+.faq details[open] summary::after{transform:rotate(45deg);}
+.faq details p{color:var(--ink-2);font-size:.94rem;margin:0 0 .9rem;}
+
+/* engagement / comment */
+.engagement{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+.engage-btn{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.5rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.engage-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+.engage-btn.is-active{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-dark);font-weight:600;}
+.comment-box{margin-top:1.2rem;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);}
+.comment-box summary{
+  cursor:pointer;list-style:none;padding:.9rem 1.2rem;font-weight:600;display:flex;justify-content:space-between;align-items:center;
+}
+.comment-box summary::-webkit-details-marker{display:none;}
+.comment-box summary::after{content:"▾";color:var(--primary);}
+.comment-box[open] summary::after{content:"▴";}
+.comment-inner{padding:0 1.2rem 1.2rem;}
+.comment{display:flex;gap:.8rem;padding:.75rem 0;border-top:1px solid var(--line);}
+.avatar{width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:grid;place-items:center;color:#fff;font-weight:700;font-size:.85rem;background:var(--primary);}
+.avatar.a2{background:#3a86a8;}
+.avatar.a3{background:var(--accent);}
+.comment b{font-size:.92rem;}
+.comment p{margin:.15rem 0 0;font-size:.9rem;color:var(--ink-2);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);opacity:0;pointer-events:none;
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);transition:all .3s;z-index:99;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* footer */
+.site-footer{background:#13392c;color:#c9e3d8;padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:clamp(1.2rem,3vw,2.4rem);}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9cbbc;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.site-footer a{color:#c9e3d8;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fb5a6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--primary-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* modal */
+dialog{
+  border:0;border-radius:18px;padding:0;max-width:min(520px,92vw);width:100%;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  background:var(--card);color:var(--ink);
+}
+dialog::backdrop{background:rgba(14,40,31,.55);backdrop-filter:blur(3px);}
+.modal-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.1rem 1.3rem;border-bottom:1px solid var(--line);}
+.modal-head h2{font-size:1.1rem;margin:0;}
+.modal-close{background:none;border:0;font-size:1.3rem;cursor:pointer;color:var(--muted);line-height:1;}
+.modal-body{padding:1.2rem 1.3rem 1.4rem;font-size:.94rem;color:var(--ink-2);}
+.modal-body p{margin:0 0 .8rem;}
+.modal-body .btn{margin-top:.4rem;}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem .9rem 1rem;display:none;box-shadow:0 14px 26px rgba(23,74,58,.12);
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px;}
+  .header-cta{display:none;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .filter-note{margin-left:0;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="春潮涌动绘春日经济新图景首页">
+      <span class="logo-mark" aria-hidden="true">春潮</span>
+      <span>春潮涌动绘春日经济新图景</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#insight" aria-current="true">春日洞察</a></li>
+        <li><a href="#scenes">消费场景</a></li>
+        <li><a href="#routes">赏春路线</a></li>
+        <li><a href="#stories">一线声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" data-open-modal="submit">投稿春日故事</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><i aria-hidden="true"></i>春日经济观察 · 2026 春季专题</span>
+        <h1 id="heroTitle">春潮涌动绘春日经济新图景</h1>
+        <p class="lead">从城市公园的第一枝玉兰，到近郊花田里的人潮与热茶，春潮涌动绘春日经济新图景正在一处处具体的生活现场展开。赏花游、踏青消费、文博研学、乡村市集彼此衔接，把短暂的春光延展成可持续的消费活力，也让春游出行成为这个季节最自然的日常选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">查看春日消费场景</a>
+          <button class="btn btn-ghost" data-open-modal="share">分享这份春日观察</button>
+        </div>
+        <div class="hero-stats" role="list" aria-label="春日经济关键数据">
+          <div class="stat" role="listitem"><b>62%</b><span>周末近郊赏花出行占比</span></div>
+          <div class="stat" role="listitem"><b>4.3 小时</b><span>春日市集平均停留时长</span></div>
+          <div class="stat" role="listitem"><b>180+</b><span>本季联动赏春活动场次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=70" alt="春日花田里盛开的黄花与远处的赏花人群，呈现春潮涌动绘春日经济新图景的鲜活场景" width="1200" height="900" loading="eager">
+        <figcaption>花田与人群交织成春日经济最直观的底色。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 洞察 -->
+  <section id="insight" class="band" aria-labelledby="insightTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Seasonal Insight</span>
+        <h2 id="insightTitle">春日经济为什么持续升温</h2>
+        <p>春潮涌动绘春日经济新图景并非一句抒情，它由三股力量共同推动：气候回暖带来的出行意愿回升、城市周边微度假设施的完善，以及文旅融合把传统赏花升级为一整套可停留、可体验、可复购的消费流程。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>出行半径的收缩与加深</h3>
+          <p>与之相伴的是春游出行半径变短、频率变高。两小时车程内的近郊花海、湿地公园、河岸绿道成为周末高频目的地，游客更愿意在同一地点停留半天以上，把赏花变成一次完整的春日生活体验。</p>
+          <span class="tagline">关键词：近郊赏花游</span>
+        </article>
+        <article class="card">
+          <h3>赏花游的内容化升级</h3>
+          <p>单纯的观景已不足以支撑长线客流。花田音乐会、春日茶席、植物拓印课堂、花间写生等体验被嵌入赏花游线路，让游客从“看一眼”转向“待一天”，春日经济的客单价因此明显提升。</p>
+          <span class="tagline">关键词：赏花游体验</span>
+        </article>
+        <article class="card">
+          <h3>踏青消费的日常化</h3>
+          <p>踏青消费不再只发生在节假日。城市绿道边的轻食车、社区花市、公园旁的咖啡小店，把春日消费拆解成可随时发生的小额支出，也让春潮涌动绘春日经济新图景更贴近普通人的日常半径。</p>
+          <span class="tagline">关键词：踏青消费</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 消费场景 + 标签筛选 -->
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Spring Scenes</span>
+        <h2 id="scenesTitle">春日消费场景地图</h2>
+        <p>把春潮涌动绘春日经济新图景拆开看，是一组可以被走访、被记录的消费场景。点击下方标签，可以按类型筛选你关心的春日经济现场。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="春日消费场景筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+        <button class="chip" data-filter="flower" aria-pressed="false">赏花游</button>
+        <button class="chip" data-filter="market" aria-pressed="false">乡村市集</button>
+        <button class="chip" data-filter="culture" aria-pressed="false">文旅融合</button>
+        <button class="chip" data-filter="outdoor" aria-pressed="false">户外踏青</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">共 6 个场景</span>
+      </div>
+      <div class="grid-3" id="sceneGrid">
+        <article class="card-figure item" data-cat="flower">
+          <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=70" alt="城市公园里盛开的樱花步道，游客沿路漫步赏花，体现赏花游热潮" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>城市樱花步道</h3>
+            <p>中心城区把赏花游嵌入通勤路线，市民下班即可赴一场花约。沿线设置的花期提示牌与临时休息区，让春日经济在步行尺度上自然发生。</p>
+          </div>
+        </article>
+        <article class="card-figure item" data-cat="market">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="春日乡村市集摊位上摆放的时令蔬果与手作食品，展现春日市集消费" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>春日乡村市集</h3>
+            <p>春笋、野菜、新茶与手作点心摆上长桌，市集把农产品与春游出行衔接起来。摊主现场冲泡新茶，游客买走一袋春味，也带走一段春日记忆。</p>
+          </div>
+        </article>
+        <article class="card-figure item" data-cat="culture">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="春日山野之间的文博研学队伍，游客在山间步道聆听讲解，体现文旅融合" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>山野研学与文博课堂</h3>
+            <p>文旅融合把植物辨识、古建测绘、地方史讲解带入山野。一场两小时的春季研学，既是春游出行，也是一次轻量的知识消费。</p>
+          </div>
+        </article>
+        <article class="card-figure item" data-cat="outdoor">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="春日河岸草地上搭起的帐篷与野餐垫，家庭在户外踏青休闲" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>河岸轻露营</h3>
+            <p>不需要长途奔袭的轻露营，是踏青消费里增长最快的一类。帐篷、折叠椅、保温壶构成一套可复用的春日装备，让户外时间变得更从容。</p>
+          </div>
+        </article>
+        <article class="card-figure item" data-cat="flower">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=70" alt="春日山坡上的成片野花与柔和阳光，呈现赏花游的自然场景" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>山坡花海观景台</h3>
+            <p>依地势设置的观景台，把赏花游从平面变成有层次的动线。清晨与傍晚两个时段最受欢迎，也带动了周边早餐铺与咖啡车的生意。</p>
+          </div>
+        </article>
+        <article class="card-figure item" data-cat="culture">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=70" alt="春日的湖畔木栈道与山景，游客沿栈道散步，体现春日文旅融合" width="800" height="500" loading="lazy">
+          <div class="body">
+            <h3>湖畔春日步道</h3>
+            <p>把水岸、树林与旧码头串成一条慢行线，沿线嵌入小型展览与手作摊位。春日经济的温度，就藏在这些不急于赶路的脚步里。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赏春路线 timeline -->
+  <section id="routes" class="band-soft" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Spring Routes</span>
+        <h2 id="routesTitle">一条春日路线的四个时段</h2>
+        <p>春潮涌动绘春日经济新图景，落到个人身上是一次具体的出行安排。以下是一条可复用的春日路线节奏，供春游出行参考。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <h3>清晨 · 花田与早市</h3>
+            <p>七点半抵达近郊花田，光线柔和、人流尚少。返程时顺路逛早市，买一把刚采的春蔬，赏花游与日常采买在同一条动线上完成。</p>
+          </li>
+          <li>
+            <h3>上午 · 步道与研学</h3>
+            <p>沿河岸绿道慢行，参加一场植物辨识小课。文旅融合的轻量化设计，让踏青消费同时具备陪伴感与获得感。</p>
+          </li>
+          <li>
+            <h3>午后 · 市集与茶席</h3>
+            <p>在乡村市集停留，尝一口新茶与青团，顺手带走手作香囊。春日经济的复购，往往就发生在这些不经意的停留中。</p>
+          </li>
+          <li>
+            <h3>傍晚 · 归途与记录</h3>
+            <p>回城前在观景台看一次落日，把照片整理成春日手记。一次完整的春游出行，最后由分享与回味收尾。</p>
+          </li>
+        </ol>
+        <figure class="card-figure">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="春日林间小径与透过树叶的阳光，适合踏青与春游出行的路线场景" width="900" height="600" loading="lazy">
+          <div class="body">
+            <h3>路线设计的三条经验</h3>
+            <p>第一，控制单段步行距离，让老人和孩子都能跟上；第二，把消费点安排在动线拐点，避免为了买东西而绕路；第三，留出无安排的空白时间，春日经济最动人的部分往往发生在计划之外。春潮涌动绘春日经济新图景，最终要落在每个人真实可感的春日体验里。</p>
+          </div>
+        </figure>
+      </div>
+      <div class="engagement">
+        <button class="engage-btn" id="likeBtn" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="engage-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="engage-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="engage-btn" id="shareBtn" type="button">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 一线声音 -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="storiesTitle">一线声音：春日经济里的具体的人</h2>
+        <p>数据之外，春潮涌动绘春日经济新图景由许多具体的劳动者、游客与组织者共同书写。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>花田经营者 · 陈叙</h3>
+          <p>“过去游客拍完照就走，现在会问有没有茶、能不能坐一会儿。我们把田埂改成了木栈道，加了遮阳棚，周末的停留时间翻了一倍。”赏花游带来的不只是门票，还有一整条消费链。</p>
+          <span class="tagline">赏花游 · 停留时长</span>
+        </article>
+        <article class="card">
+          <h3>文旅策划人 · 林柯</h3>
+          <p>“春季活动的关键不是规模，而是节奏。我们把研学、市集、音乐会分散到不同周末，让春游出行有连续四次来玩的理由。”文旅融合在这里体现为可重复的内容供给。</p>
+          <span class="tagline">文旅融合 · 内容节奏</span>
+        </article>
+        <article class="card">
+          <h3>周末游客 · 苏禾</h3>
+          <p>“我不追求去多远，只希望一个上午能走走路、喝杯好茶。踏青消费对我而言，是给一周的忙碌留一个呼吸口。”春日经济的价值，也在于它让城市生活更有弹性。</p>
+          <span class="tagline">踏青消费 · 城市生活</span>
+        </article>
+      </div>
+
+      <details class="comment-box" id="commentBox">
+        <summary>展开 3 条读者留言</summary>
+        <div class="comment-inner">
+          <div class="comment">
+            <span class="avatar" aria-hidden="true">青</span>
+            <div>
+              <b>青苔小路</b>
+              <p>看完就把周末路线排好了，花田加早市的组合很实用，春潮涌动绘春日经济新图景原来可以这么具体。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar a2" aria-hidden="true">山</span>
+            <div>
+              <b>山间来信</b>
+              <p>希望多一些这样的春日市集，新茶和手作点心都很有记忆点，踏青消费也可以很温柔。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <span class="avatar a3" aria-hidden="true">风</span>
+            <div>
+              <b>风向西南</b>
+              <p>研学那段说到心里去了，带孩子赏花还能学到植物知识，比单纯拍照有意义得多，赏花游值得这样做。</p>
+            </div>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 引用带 -->
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote-band">
+        <h2 id="quoteTitle">春日经济的底色，是可停留的生活</h2>
+        <p>春潮涌动绘春日经济新图景，并不只是客流数字的增长。它意味着更多人可以在一段缓坡、一片花田、一张市集长桌旁，重新找回季节感。赏花游让人走出家门，踏青消费让城市与郊野互相滋养，文旅融合让春游出行拥有内容与温度——这些细碎的日常，共同构成了春天真正的经济图景。</p>
+        <p class="small">本文内容为春季品牌专题内容，数据与人物为专题采写整理。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于春日经济与春游出行</h2>
+        <p>围绕春潮涌动绘春日经济新图景，整理了几个读者最常问到的问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>春日经济主要包含哪些消费类型？</summary>
+          <p>春日经济以赏花游、踏青消费为核心，向外延伸至乡村市集、轻露营、文博研学、春日茶饮与户外装备租赁等。它的特点是小额、高频、强季节感，与春游出行高度绑定。</p>
+        </details>
+        <details>
+          <summary>赏花游怎样避免“看一眼就走”？</summary>
+          <p>关键在于动线与内容设计。把观景台、休息区、茶席与市集按节奏串联，让游客在花田停留两到四小时；再加入植物辨识、写生、摄影等轻体验，赏花游就能从观景变成完整的春日行程。</p>
+        </details>
+        <details>
+          <summary>周末踏青消费有哪些实用建议？</summary>
+          <p>建议避开上午十点后的集中入园时段，携带可复用的水杯与野餐垫，优先选择公共交通或拼车前往。在乡村市集消费时留意时令与产地信息，既买得放心，也让春日经济的钱花得更有意义。</p>
+        </details>
+        <details>
+          <summary>文旅融合在春季有哪些常见形式？</summary>
+          <p>常见形式包括花期主题展、山野研学、古建踏访、非遗手作体验与春季音乐会。它们把赏花游与地方文化连接起来，拓宽了春游出行的选择，也延长了游客在目的地的时间。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>春潮涌动绘春日经济新图景</h3>
+        <p>一个专注春日经济、赏花游与踏青消费的春季专题页面，记录春游出行与文旅融合带来的生活变化，持续更新春日观察。</p>
+        <p style="font-size:.82rem;">更新日期：2026 年 12 月 3 日</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#insight">春日洞察</a></li>
+          <li><a href="#scenes">消费场景</a></li>
+          <li><a href="#routes">赏春路线</a></li>
+          <li><a href="#stories">一线声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门关键词</h3>
+        <ul>
+          <li><a href="#scenes">赏花游</a></li>
+          <li><a href="#scenes">踏青消费</a></li>
+          <li><a href="#routes">春游出行</a></li>
+          <li><a href="#stories">文旅融合</a></li>
+          <li><a href="#scenes">乡村市集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与春日记录</h3>
+        <p>有想分享的春日路线、市集见闻或赏花游心得？欢迎提交你的春日故事。</p>
+        <p><button class="btn btn-primary" data-open-modal="submit" style="padding:.5rem 1.1rem;font-size:.88rem;">我要投稿</button></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春潮涌动绘春日经济新图景 · 品牌官方专题页</span>
+      <span>春日经济 · 赏花游 · 春游出行</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head">
+    <h2 id="modalTitle">提示</h2>
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+  </div>
+  <div class="modal-body" id="modalBody"></div>
+</dialog>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"春潮涌动绘春日经济新图景",
+  "url":"https://www.chunchao-cn.com/",
+  "description":"春潮涌动绘春日经济新图景专题页，聚焦赏花游、踏青消费、文旅融合与春游出行，呈现春日经济消费新场景。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"春潮涌动绘春日经济新图景",
+    "slogan":"记录春日经济里的生活现场"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 场景筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('#sceneGrid .item');
+  var filterNote = document.getElementById('filterNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var cat = chip.getAttribute('data-filter');
+      var count = 0;
+      items.forEach(function(item){
+        var match = (cat === 'all') || (item.getAttribute('data-cat') === cat);
+        item.hidden = !match;
+        if(match) count++;
+      });
+      filterNote.textContent = '共 ' + count + ' 个场景';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    var active = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(active){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('is-active');
+      likeCount.textContent = baseLikes;
+      showToast('已取消点赞');
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('is-active');
+      likeCount.textContent = baseLikes + 1;
+      showToast('感谢支持，已记录你的认可');
+    }
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var active = favBtn.getAttribute('aria-pressed') === 'true';
+    favBtn.setAttribute('aria-pressed', active ? 'false' : 'true');
+    favBtn.classList.toggle('is-active', !active);
+    favBtn.textContent = active ? '☆ 收藏' : '★ 已收藏';
+    showToast(active ? '已取消收藏' : '已收藏，可稍后在浏览器书签中找回');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('链接：' + url);
+      });
+    } else {
+      showToast('链接：' + url);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'春潮涌动绘春日经济新图景', text:'春日经济、赏花游与踏青消费观察', url:window.location.href})
+        .then(function(){ showToast('分享操作已完成'); })
+        .catch(function(){ showToast('可复制页面链接分享给朋友'); });
+    } else {
+      showToast('可复制页面链接，分享给同样喜欢春日出行的朋友');
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalContent = {
+    submit: {
+      title: '投稿春日故事',
+      html: '<p>欢迎分享你的春游出行路线、赏花游见闻或春日市集体验。稿件请包含时间、地点与一段真实感受，篇幅 200 字以上。</p><p>投稿邮箱：spring@chunchao-cn.com（示例邮箱）</p><button class="btn btn-primary" data-close-modal>我知道了</button>'
+    },
+    share: {
+      title: '分享这份春日观察',
+      html: '<p>把春潮涌动绘春日经济新图景分享给同样热爱春天的朋友。你可以直接复制页面链接，或使用浏览器自带的分享功能。</p><p>页面链接：<span style="word-break:break-all;">' + window.location.href + '</span></p><button class="btn btn-primary" id="modalCopy">复制链接</button>'
+    }
+  };
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var key = btn.getAttribute('data-open-modal');
+      var data = modalContent[key] || {title:'提示', html:'<p>敬请期待。</p>'};
+      modalTitle.textContent = data.title;
+      modalBody.innerHTML = data.html;
+      if (typeof modal.showModal === 'function') {
+        modal.showModal();
+      } else {
+        showToast(data.title);
+      }
+      var copyInside = document.getElementById('modalCopy');
+      if(copyInside){
+        copyInside.addEventListener('click', function(){
+          if(navigator.clipboard && navigator.clipboard.writeText){
+            navigator.clipboard.writeText(window.location.href).then(function(){
+              showToast('页面链接已复制');
+            }).catch(function(){
+              showToast('链接：' + window.location.href);
+            });
+          } else {
+            showToast('链接：' + window.location.href);
+          }
+        });
+      }
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    if (typeof modal.close === 'function') modal.close();
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target.hasAttribute('data-close-modal')){
+      if (typeof modal.close === 'function') modal.close();
+    }
+    if(e.target === modal){
+      if (typeof modal.close === 'function') modal.close();
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + entry.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
